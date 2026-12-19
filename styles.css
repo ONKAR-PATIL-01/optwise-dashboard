@@ -654,6 +654,19 @@ table th {
     letter-spacing: -0.01em;
 }
 
+.profit-tag {
+    display: inline-block;
+    margin-left: 4px;
+    padding: 0 4px;
+    border-radius: 3px;
+    background: var(--warn-bg);
+    color: #8a5300;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    vertical-align: 1px;
+}
+
 .profit-positive {
     border-left: 3px solid var(--pos);
 }
